@@ -1,6 +1,6 @@
-# Doordarshan Developer Portfolio
+# Samyak Portfolio
 
-A unique, retro-themed portfolio website designed to replicate the experience of watching a vintage CRT television. This project showcases my skills, experience, and projects through an interactive TV interface complete with a remote control, channel switching, and nostalgic visual effects.
+A unique, retro-themed portfolio website designed to replicate the experience of watching a vintage CRT television. This project showcases Samyak's skills, experience, and projects through an interactive TV interface complete with a remote control, channel switching, and nostalgic visual effects.
 
 ## Features
 
